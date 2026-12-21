@@ -1,0 +1,12 @@
+# Terraform local state and credentials
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
