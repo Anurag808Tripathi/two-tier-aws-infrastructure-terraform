@@ -35,8 +35,8 @@ This project demonstrates a **Two-Tier architecture on AWS** using **Terraform**
 ### 1️⃣ Clone the Repository  
 
 ```bash
-git clone https://github.com/NotHarshhaa/DevOps-Projects
-cd DevOps-Projects/DevOps-Project-11/
+git clone https://github.com/Anurag808Tripathi/two-tier-aws-infrastructure-terraform.git
+cd two-tier-aws-infrastructure-terraform
 ```  
 
 ### 2️⃣ Configure Variables
@@ -108,16 +108,6 @@ I’d love to hear your feedback! Feel free to share your thoughts.
 
 - **Email**: tanurag808@gmail.com
 - **GitHub**: [@Anurag808Tripathi](https://github.com/users/Anurag808Tripathi/projects/1)  
-- **Blog**: [ProDevOpsGuy](https://blog.prodevopsguytech.com)  
-- **Telegram Community**: [Join Here](https://t.me/prodevopsguy)  
-- **LinkedIn**: [Harshhaa Vardhan Reddy](https://www.linkedin.com/in/harshhaa-vardhan-reddy/)  
 
----
+--
 
-## ⭐ Support the Project  
-
-If you found this helpful, consider **starring** ⭐ the repository and sharing it with your network! 🚀  
-
-### 📢 Stay Connected  
-
-![Follow Me](https://imgur.com/2j7GSPs.png)
